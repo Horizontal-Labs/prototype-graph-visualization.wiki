@@ -27,13 +27,10 @@ This will generate a file called graph.html.
 
 ## 4. Color Coding
 
-🟢 Green nodes → premises supporting claims (pro).
-
-🔴 Red nodes → premises attacking claims (con).
-
-⚪ Gray nodes → unmatched premises (null).
-
-🔵 Blue nodes → claims.
+- 🟢 Green nodes → premises supporting claims (pro).
+- 🔴 Red nodes → premises attacking claims (con).
+- ⚪ Gray nodes → unmatched premises (null).
+- 🔵 Blue nodes → claims.
 
 ---
 
