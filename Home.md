@@ -11,6 +11,6 @@ It is designed to work with outputs from the [synapse-sparks argument linker](ht
 - [How It Works](./How-It-Works)  
 - [Input Format](./Input-Format)  
 - [Usage Guide](./Usage-Guide)  
-- [Results & Examples](./Results)  
+- [Result](./Results)  
 
 ---
