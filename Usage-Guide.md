@@ -11,9 +11,8 @@ Follow these steps to generate and view a graph:
 ---
 
 ## 2. Run Conversion
-```bash
-python converter.py output.json
-```
+- Run the notebook [Cytoscape.ipynb](https://github.com/Horizontal-Labs/prototype-graph-visualization/blob/main/Cytoscape.ipynb)  
+
 
 This will generate a file called graph.html.
 
