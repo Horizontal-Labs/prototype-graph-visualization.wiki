@@ -1,8 +1,4 @@
 
----
-
-# 📄 `Usage-Guide.md`
-```markdown
 # Usage Guide
 
 Follow these steps to generate and view a graph:
